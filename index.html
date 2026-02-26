@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoinFlip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🪙 CoinFlip</h1>
+        
+        <div class="coin-container">
+            <div class="coin" id="coin">
+                <div class="side heads">
+                    <span>H</span>
+                </div>
+                <div class="side tails">
+                    <span>T</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="result" id="result">Ready to flip!</div>
+        
+        <div class="buttons">
+            <button id="flipBtn" class="btn btn-primary">Flip Coin</button>
+            <button id="untilHeadsBtn" class="btn btn-secondary">Flip Until Heads</button>
+            <button id="untilTailsBtn" class="btn btn-secondary">Flip Until Tails</button>
+            <button id="resetBtn" class="btn btn-reset">Reset Stats</button>
+        </div>
+        
+        <div class="stats">
+            <h2>📊 Stats</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">Total Flips</span>
+                    <span class="stat-value" id="totalFlips">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Heads</span>
+                    <span class="stat-value" id="headsCount">0</span>
+                    <span class="stat-percent" id="headsPercent">0%</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Tails</span>
+                    <span class="stat-value" id="tailsCount">0</span>
+                    <span class="stat-percent" id="tailsPercent">0%</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Current Streak</span>
+                    <span class="stat-value" id="currentStreak">0</span>
+                    <span class="stat-type" id="streakType">-</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Best Streak</span>
+                    <span class="stat-value" id="bestStreak">0</span>
+                    <span class="stat-type" id="bestStreakType">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
